@@ -1,0 +1,11 @@
+{
+  "template": "countdown",
+  "size": "grid",
+  "city": "Dublin",
+  "headline": [
+    "ONE",
+    "WEEK",
+    "TO GO"
+  ],
+  "url": "battlewithus.com"
+}

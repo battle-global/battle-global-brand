@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<!-- Paths below are read from the top of the repository. npm run pdf sets this for you wherever the page is. -->
+<base href="../../">
+<!-- The brand fonts on this machine (npm run fonts writes this file). npm run pdf adds them for you. -->
+<link rel="stylesheet" href="fonts/brand-fonts.css">
+<!-- The PDF title (BRAND-RULES D8). It names the event, as the lockup does. -->
+<title>BATTLE GLOBAL DUBLIN what to expect</title>
+<!--
+  BATTLE GLOBAL A4 one-pager (BRAND-RULES section 9).
+  Copy this file anywhere, change only the words, the city and the lockup file, then run:
+    npm run pdf -- <your-copy.html>
+  Rules: one white page; off black for every word, rule and table line; the city's Dark Stacked lockup top left;
+  facts only from copy/public-facts.json; anything about money, charity, rules, scoring, timings or what an entry
+  includes only as approved wording (copy/approved-wording.txt, copy/published-lines.txt). No arrows, icons or emoji.
+-->
+<style>
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #FFFFFF; }
+.page { width: 210mm; height: 297mm; padding: 14mm; position: relative; overflow: hidden; background: #FFFFFF; color: #191919; }
+.label { font-family: 'BG Violet'; font-weight: 400; text-transform: uppercase; letter-spacing: .3em; font-size: 9pt; line-height: 1.3; }
+.h12 { font-family: 'BG Midnight 12'; font-weight: 900; text-transform: uppercase; letter-spacing: -0.01em; line-height: .82; font-size: 36pt; }
+.body { font-family: 'BG Commons'; font-weight: 400; font-size: 11pt; line-height: 1.4; max-width: 150mm; }
+.body p + p { margin-top: 2mm; }
+.serif { font-family: 'BG Serif'; font-weight: 400; letter-spacing: -0.02em; font-size: 16pt; }
+.lockup { display: block; width: 52mm; height: auto; }
+table { border-collapse: collapse; width: 100%; }
+th { font-family: 'BG Commons'; font-weight: 600; text-transform: uppercase; font-size: 10pt; text-align: left; padding: 2.5mm 0; border-bottom: 1pt solid #191919; }
+td { font-family: 'BG Commons'; font-weight: 400; font-size: 11pt; padding: 2.5mm 0; border-bottom: 0.5pt solid #191919; vertical-align: top; }
+td:first-child, th:first-child { width: 45mm; }
+.foot { position: absolute; left: 14mm; right: 14mm; bottom: 14mm; display: flex; justify-content: space-between; align-items: baseline; }
+</style>
+</head>
+<body>
+<div class="page">
+  <img class="lockup" src="assets/logos/location/Dublin/BATTLE-GLOBAL_Dublin_Stacked_Dark_RGB.svg" alt="BATTLE GLOBAL DUBLIN">
+  <div class="label" style="margin-top:22mm">WHAT TO EXPECT</div>
+  <div class="h12" style="margin-top:5mm">THE FORMAT</div>
+  <div class="label" style="margin-top:7mm">SATURDAY 20 MARCH 2027 / RDS SIMMONSCOURT</div>
+  <div class="body" style="margin-top:10mm">
+    <p>Teams of four.</p>
+    <p>All women, all men or mixed.</p>
+    <p>Nine stations in three zones, always in the same order.</p>
+    <p>5 minutes work, 4 minutes rest.</p>
+    <p>Max effort at every station.</p>
+    <p>First-timers are welcome.</p>
+  </div>
+  <table style="margin-top:12mm">
+    <tr><th>Zone</th><th>Stations</th></tr>
+    <tr><td>Endurance</td><td>Bike, Ski / Row, Run</td></tr>
+    <tr><td>Power</td><td>Squats, Sandbag ground to shoulder, Dumbbell ground to overhead</td></tr>
+    <tr><td>Burn</td><td>Burpee broad jump, Sit ups / push ups, Wall balls</td></tr>
+  </table>
+  <!-- A cleared, full-colour photo may go here, in a frame (BRAND-RULES P1, D6). Keep it in photos/ and write its path
+       from the top of the repository, for example:
+       <img src="photos/your-photo.jpg" alt="..." style="display:block;width:100%;height:62mm;object-fit:cover;margin-top:12mm"> -->
+  <div class="foot">
+    <div class="serif">battlewithus.com</div>
+    <div class="label">Free to watch.</div>
+  </div>
+</div>
+</body>
+</html>

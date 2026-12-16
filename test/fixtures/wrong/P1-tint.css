@@ -1,0 +1,1 @@
+.photo img { filter: sepia(1) hue-rotate(200deg); mix-blend-mode: screen; }

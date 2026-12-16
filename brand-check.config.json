@@ -1,0 +1,24 @@
+{
+  "note": "Paths the brand check skips when it walks a folder. These files quote the rules and the mistakes on purpose, and the rendered examples show an empty photo slot on purpose (the tests check them). Naming a file directly on the command line always checks it.",
+  "ignore": [
+    "BRAND-RULES.md",
+    "README.md",
+    "CLAUDE.md",
+    "AGENTS.md",
+    "CHANGELOG.md",
+    "GOVERNANCE.md",
+    "brand-check.config.json",
+    "package.json",
+    "package-lock.json",
+    "assets/**/*.md",
+    "assets/colours/tokens.json",
+    "assets/logos/MANIFEST.json",
+    "copy/**",
+    "templates/README.md",
+    "templates/documents/README.md",
+    "templates/documents/preview/**",
+    "examples/common-mistakes/**",
+    "test/**",
+    "templates/examples/output/**"
+  ]
+}

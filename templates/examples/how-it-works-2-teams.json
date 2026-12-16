@@ -1,0 +1,15 @@
+{
+  "template": "text",
+  "size": "grid",
+  "field": "pink",
+  "label": "HOW IT WORKS",
+  "headline": [
+    "TEAMS",
+    "OF FOUR"
+  ],
+  "body": [
+    "All women, all men or mixed.",
+    "First-timers are welcome."
+  ],
+  "counter": "02 / 04"
+}

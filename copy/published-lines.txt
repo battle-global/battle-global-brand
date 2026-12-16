@@ -1,0 +1,21 @@
+# Sentences already published on battlewithus.com (checked 16 December 2026).
+# The brand check accepts these word for word, even though they mention money, charity or fundraising.
+# Reuse them exactly. Any change to a sentence makes it new wording, which needs the brand owner's approval.
+# One sentence per line. Only the brand owner edits this file.
+
+All women, all men or mixed.
+Your team picks the charity.
+What you raise counts on the leaderboard.
+Fundraising is optional.
+Raise for your cause
+A charity of your choice.
+Your team raises money for a charity of your choice.
+Your team can fundraise for a charity of your choice.
+Choose a charity to fundraise for
+Free entry for friends and family
+Friends and family can watch for free.
+It is free to watch.
+You do not have to fundraise.
+There is no minimum.
+No minimum.
+Optional.

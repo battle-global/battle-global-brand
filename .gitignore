@@ -1,0 +1,14 @@
+node_modules/
+.DS_Store
+
+# Licensed fonts are never committed. Put your own licensed copies here (see assets/FONTS.md).
+fonts/*
+!fonts/README.md
+
+# Your own work: renders and photos stay on your machine unless the brand owner says otherwise.
+out/
+photos/
+*.local.*
+
+# PDFs made from the templates embed subsets of the licensed brand fonts: never commit them.
+*.pdf

@@ -1,0 +1,27 @@
+{
+  "name": "battle-global-brand",
+  "version": "2.0.0",
+  "description": "BATTLE GLOBAL brand rules, master assets, templates and the brand check for social, digital and business documents.",
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "check": "node tools/brand-check.mjs",
+    "check:assets": "node tools/brand-check.mjs --assets",
+    "fonts": "node tools/fonts.mjs",
+    "render": "node templates/render.mjs",
+    "render:examples": "node templates/render.mjs templates/examples --draft",
+    "pdf": "node tools/make-pdf.mjs",
+    "pdf:examples": "node tools/make-pdf.mjs templates/documents/a4.html --out out/a4.pdf && node tools/make-pdf.mjs templates/documents/a4-one-pager.html --out out/a4-one-pager.pdf",
+    "mistakes": "node examples/common-mistakes/build.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "jpeg-js": "0.4.4",
+    "playwright": "1.62.1",
+    "pngjs": "7.0.0"
+  }
+}

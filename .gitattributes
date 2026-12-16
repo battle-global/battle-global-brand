@@ -1,0 +1,5 @@
+# The agency lockups are checked byte for byte: never let git change their line endings.
+assets/logos/** -text
+*.png binary
+*.jpg binary
+*.woff2 binary

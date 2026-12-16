@@ -1,0 +1,15 @@
+{
+  "template": "text",
+  "size": "grid",
+  "field": "orange",
+  "label": "HOW IT WORKS",
+  "headline": [
+    "YOUR",
+    "CAUSE"
+  ],
+  "body": [
+    "Your team picks the charity."
+  ],
+  "counter": "04 / 04",
+  "last": true
+}

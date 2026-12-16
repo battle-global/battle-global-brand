@@ -1,0 +1,221 @@
+{
+  "note": "Facts that are public on battlewithus.com. Only the brand owner (or someone the brand owner asks) edits this file, and only to match the site. The file is trusted until \"recheckAfter\" (14 days after \"checked\"). Until then, use it as it is: you do not need to open the site. After that day the brand check holds every date and venue; someone with web access checks battlewithus.com/events/<city> and updates the file (new \"checked\" and \"recheckAfter\"), or you ask the brand owner. A date is stated only when the site shows it. An event with \"date\": null and \"dateText\": null has no public date: say nothing about its date (no TBC, no month, no year). Date styles: British everywhere (\"Saturday 20 March 2027\", \"SATURDAY 20 MARCH 2027\", labels \"20.03.27\", big dates \"SAT / 20TH / MAR / 2027\"); US style in US assets, for events marked \"dateStyle\": \"US\" and for US audiences (\"Sunday, April 11, 2027\", \"SUNDAY, APRIL 11, 2027\", big dates \"SUN / APR / 11TH / 2027\", never an all-number date). Venues exactly as written (capitals allowed). \"onSale\": true means the event page says it is on sale; only then may a design say REGISTER TODAY, TICKETS AVAILABLE NOW or similar. \"code\" is a city code the agency has confirmed; \"codeOnHold\" is a code the agency has not confirmed: do not use it, ask the brand owner. format.lines are sentences you may use word for word. The zones and station names may be listed as written; how stations are scored is not stated here, so scoring wording needs the brand owner.",
+  "checked": "2026-12-16",
+  "recheckAfter": "2026-12-30",
+  "brand": {
+    "name": "BATTLE GLOBAL",
+    "website": "battlewithus.com",
+    "instagram": "@battleglobal",
+    "strapline": "The world's most impactful hybrid fitness challenge.",
+    "descriptor": "team fitness and fundraising challenge",
+    "roundelLine": "OUR CHALLENGE. YOUR CAUSE.",
+    "heritageLines": [
+      "Battle Cancer is now BATTLE GLOBAL.",
+      "Born as Battle Cancer.",
+      "BATTLE GLOBAL was born as Battle Cancer.",
+      "Battle Cancer events now run as BATTLE GLOBAL.",
+      "Battle Cancer Dublin now runs as BATTLE GLOBAL DUBLIN."
+    ]
+  },
+  "format": {
+    "lines": [
+      "Teams of four.",
+      "All women, all men or mixed.",
+      "Nine stations in three zones, always in the same order.",
+      "5 minutes work, 4 minutes rest.",
+      "Max effort at every station.",
+      "First-timers are welcome.",
+      "Free to watch."
+    ],
+    "zones": [
+      {
+        "zone": "Endurance",
+        "stations": [
+          "Bike",
+          "Ski / Row",
+          "Run"
+        ]
+      },
+      {
+        "zone": "Power",
+        "stations": [
+          "Squats",
+          "Sandbag ground to shoulder",
+          "Dumbbell ground to overhead"
+        ]
+      },
+      {
+        "zone": "Burn",
+        "stations": [
+          "Burpee broad jump",
+          "Sit ups / push ups",
+          "Wall balls"
+        ]
+      }
+    ],
+    "division": {
+      "label": "CHALLENGE",
+      "line": "3 ZONES / 9 STATIONS"
+    },
+    "notes": [
+      "Never state a total duration.",
+      "One division from 2027. Signature and Compete are retired. Movements are not modified.",
+      "Fundraising is optional, with no minimum, for a charity of your choice. Use the published lines in copy/published-lines.txt."
+    ]
+  },
+  "events": [
+    {
+      "name": "BATTLE GLOBAL DUBLIN",
+      "city": "Dublin",
+      "code": "DUB",
+      "date": "2027-03-20",
+      "dateText": "Saturday 20 March 2027",
+      "venue": "RDS Simmonscourt (Hall 8)",
+      "onSale": true,
+      "page": "https://battlewithus.com/events/dublin"
+    },
+    {
+      "name": "BATTLE GLOBAL AUSTIN",
+      "city": "Austin",
+      "date": "2027-04-11",
+      "dateText": "Sunday 11 April 2027",
+      "dateStyle": "US",
+      "dateTextUS": "Sunday, April 11, 2027",
+      "venue": "Q2 Stadium",
+      "onSale": false,
+      "page": "https://battlewithus.com/events/austin"
+    },
+    {
+      "name": "BATTLE GLOBAL MANCHESTER",
+      "city": "Manchester",
+      "date": "2027-06-05",
+      "dateText": "Saturday 5 June 2027",
+      "venue": null,
+      "onSale": false,
+      "page": "https://battlewithus.com/events/manchester"
+    },
+    {
+      "name": "BATTLE GLOBAL PARIS",
+      "city": "Paris",
+      "date": "2027-06-19",
+      "dateText": "Saturday 19 June 2027",
+      "venue": null,
+      "onSale": false,
+      "page": "https://battlewithus.com/events/paris"
+    },
+    {
+      "name": "BATTLE GLOBAL SINGAPORE",
+      "city": "Singapore",
+      "date": "2027-07-03",
+      "dateText": "Saturday 3 July 2027",
+      "venue": null,
+      "onSale": false,
+      "page": "https://battlewithus.com/events/singapore"
+    },
+    {
+      "name": "BATTLE GLOBAL BIRMINGHAM",
+      "city": "Birmingham",
+      "date": "2027-07-24",
+      "dateText": "Saturday 24 July 2027",
+      "venue": null,
+      "onSale": false,
+      "page": "https://battlewithus.com/events/birmingham"
+    },
+    {
+      "name": "BATTLE GLOBAL STOCKHOLM",
+      "city": "Stockholm",
+      "date": null,
+      "dateText": "August 2027",
+      "venue": null,
+      "onSale": false,
+      "page": "https://battlewithus.com/events/stockholm"
+    },
+    {
+      "name": "BATTLE GLOBAL BERLIN",
+      "city": "Berlin",
+      "codeOnHold": "BLN",
+      "date": "2027-09-04",
+      "dateText": "Saturday 4 September 2027",
+      "venue": null,
+      "onSale": false,
+      "page": "https://battlewithus.com/events/berlin"
+    },
+    {
+      "name": "BATTLE GLOBAL AMSTERDAM",
+      "city": "Amsterdam",
+      "date": null,
+      "dateText": "September 2027",
+      "venue": null,
+      "onSale": false,
+      "page": "https://battlewithus.com/events/amsterdam"
+    },
+    {
+      "name": "BATTLE GLOBAL LONDON",
+      "city": "London",
+      "codeOnHold": "LDN",
+      "date": "2027-10-16",
+      "dateText": "Saturday 16 October 2027",
+      "venue": "Olympia London",
+      "onSale": true,
+      "page": "https://battlewithus.com/events/london"
+    },
+    {
+      "name": "BATTLE GLOBAL EDINBURGH",
+      "city": "Edinburgh",
+      "date": "2027-10-23",
+      "dateText": "Saturday 23 October 2027",
+      "venue": "Royal Highland Centre",
+      "onSale": true,
+      "page": "https://battlewithus.com/events/edinburgh"
+    },
+    {
+      "name": "BATTLE GLOBAL MADRID",
+      "city": "Madrid",
+      "date": null,
+      "dateText": "October 2027",
+      "venue": null,
+      "onSale": false,
+      "page": "https://battlewithus.com/events/madrid"
+    },
+    {
+      "name": "BATTLE GLOBAL BARCELONA",
+      "city": "Barcelona",
+      "codeOnHold": "BCN",
+      "date": "2027-11-28",
+      "dateText": "Sunday 28 November 2027",
+      "venue": null,
+      "onSale": false,
+      "page": "https://battlewithus.com/events/barcelona"
+    },
+    {
+      "name": "BATTLE GLOBAL MIAMI",
+      "city": "Miami",
+      "date": null,
+      "dateText": "November 2027",
+      "dateStyle": "US",
+      "venue": null,
+      "onSale": false,
+      "page": "https://battlewithus.com/events/miami"
+    },
+    {
+      "name": "BATTLE GLOBAL DUBAI",
+      "city": "Dubai",
+      "date": null,
+      "dateText": null,
+      "venue": null,
+      "onSale": false,
+      "page": "https://battlewithus.com/events/dubai"
+    },
+    {
+      "name": "BATTLE GLOBAL NEW YORK",
+      "city": "New York",
+      "code": "NYC",
+      "date": null,
+      "dateText": null,
+      "dateStyle": "US",
+      "venue": null,
+      "onSale": false,
+      "page": "https://battlewithus.com/events/new-york"
+    }
+  ]
+}

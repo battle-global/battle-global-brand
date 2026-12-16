@@ -1,0 +1,15 @@
+{
+  "template": "text",
+  "size": "grid",
+  "field": "off-black",
+  "label": "HOW IT WORKS",
+  "headline": [
+    "NINE",
+    "STATIONS"
+  ],
+  "body": [
+    "Three zones: Endurance, Power and Burn.",
+    "5 minutes work, 4 minutes rest. Max effort at every station."
+  ],
+  "counter": "03 / 04"
+}

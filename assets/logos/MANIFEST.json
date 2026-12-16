@@ -1,0 +1,930 @@
+{
+  "note": "Fingerprints of the agency master lockup files, as supplied. A lockup in any work must match one of these exactly. Only the brand owner updates this file, when the agency supplies new artwork.",
+  "boxHeightUnits": 100,
+  "files": {
+    "assets/logos/location/Amsterdam/BATTLE-GLOBAL_Amsterdam_Linear_Dark_RGB.png": {
+      "sha256": "a777303df13d5103f5a78652a134182f6acc1debe0166b9169b60f64f41cf77c",
+      "kind": "location",
+      "city": "Amsterdam",
+      "layout": "linear",
+      "colourway": "dark",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/location/Amsterdam/BATTLE-GLOBAL_Amsterdam_Linear_Dark_RGB.svg": {
+      "sha256": "91943c255aaf5d60740ffa6cd84aba60da5d07ef08417cc84467b7a89aae2e83",
+      "kind": "location",
+      "city": "Amsterdam",
+      "layout": "linear",
+      "colourway": "dark",
+      "format": "svg",
+      "viewBox": [
+        1165.65,
+        100
+      ]
+    },
+    "assets/logos/location/Amsterdam/BATTLE-GLOBAL_Amsterdam_Linear_Light_RGB.png": {
+      "sha256": "4c3dfd3fcb50a129bd93350f5523fc6d208abcded8fb791329431ba76daccf5d",
+      "kind": "location",
+      "city": "Amsterdam",
+      "layout": "linear",
+      "colourway": "light",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/location/Amsterdam/BATTLE-GLOBAL_Amsterdam_Linear_Light_RGB.svg": {
+      "sha256": "db1c7c48de9b3fecea5fbdd0e8c674b5b67bf97b01908c65963ebbddb47c4b70",
+      "kind": "location",
+      "city": "Amsterdam",
+      "layout": "linear",
+      "colourway": "light",
+      "format": "svg",
+      "viewBox": [
+        1165.65,
+        100
+      ]
+    },
+    "assets/logos/location/Amsterdam/BATTLE-GLOBAL_Amsterdam_Stacked_Dark_RGB.png": {
+      "sha256": "673c295ce5c0152d94cc68bcb352fdf46a410702e52ff0ba2e2e03fcc19db3bb",
+      "kind": "location",
+      "city": "Amsterdam",
+      "layout": "stacked",
+      "colourway": "dark",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/location/Amsterdam/BATTLE-GLOBAL_Amsterdam_Stacked_Dark_RGB.svg": {
+      "sha256": "52c6da16f0edb9a127ed139e64b2f1684fd9021363ce933647e6557633e868a7",
+      "kind": "location",
+      "city": "Amsterdam",
+      "layout": "stacked",
+      "colourway": "dark",
+      "format": "svg",
+      "viewBox": [
+        517.85,
+        310
+      ]
+    },
+    "assets/logos/location/Amsterdam/BATTLE-GLOBAL_Amsterdam_Stacked_Light_RGB.png": {
+      "sha256": "b4c6ca7ed519588c267d8d944ce17a882088cf3cca9e147f0d1e925155495bde",
+      "kind": "location",
+      "city": "Amsterdam",
+      "layout": "stacked",
+      "colourway": "light",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/location/Amsterdam/BATTLE-GLOBAL_Amsterdam_Stacked_Light_RGB.svg": {
+      "sha256": "fc33583e637f2e94cdac65a0714391e55a9a7daeda07965b6d496ef0f0f2ba57",
+      "kind": "location",
+      "city": "Amsterdam",
+      "layout": "stacked",
+      "colourway": "light",
+      "format": "svg",
+      "viewBox": [
+        517.85,
+        310
+      ]
+    },
+    "assets/logos/location/Barcelona/BATTLE-GLOBAL_Barcelona_Linear_Dark_RGB.png": {
+      "sha256": "8156b0a8c557954d9e131b55dead7a0ac17d4f78b782157d3adeac6cdb7ce2d7",
+      "kind": "location",
+      "city": "Barcelona",
+      "layout": "linear",
+      "colourway": "dark",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/location/Barcelona/BATTLE-GLOBAL_Barcelona_Linear_Dark_RGB.svg": {
+      "sha256": "3ce0a39bed5a39b7d949ac219d4515153647f0f8e444a2859523eb6544466050",
+      "kind": "location",
+      "city": "Barcelona",
+      "layout": "linear",
+      "colourway": "dark",
+      "format": "svg",
+      "viewBox": [
+        1120.6,
+        100
+      ]
+    },
+    "assets/logos/location/Barcelona/BATTLE-GLOBAL_Barcelona_Linear_Light_RGB.png": {
+      "sha256": "83ed76e08b2d77f9f32b5901b4d0653c10f0b94cc7f3ff4c1fe8774acc4e5f2d",
+      "kind": "location",
+      "city": "Barcelona",
+      "layout": "linear",
+      "colourway": "light",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/location/Barcelona/BATTLE-GLOBAL_Barcelona_Linear_Light_RGB.svg": {
+      "sha256": "4f05f0d8338bb5856e28a499e2cb383b16c4726cbd6f597e1eca11ed9cee5500",
+      "kind": "location",
+      "city": "Barcelona",
+      "layout": "linear",
+      "colourway": "light",
+      "format": "svg",
+      "viewBox": [
+        1120.6,
+        100
+      ]
+    },
+    "assets/logos/location/Barcelona/BATTLE-GLOBAL_Barcelona_Stacked_Dark_RGB.png": {
+      "sha256": "8733daeb176f21e6171f716bd3de1e6a35fd16948aca7a95d243460896cbfe42",
+      "kind": "location",
+      "city": "Barcelona",
+      "layout": "stacked",
+      "colourway": "dark",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/location/Barcelona/BATTLE-GLOBAL_Barcelona_Stacked_Dark_RGB.svg": {
+      "sha256": "6362622038dd716006f71af14f55d65b29f10e70b463e3c81be2adce3580063e",
+      "kind": "location",
+      "city": "Barcelona",
+      "layout": "stacked",
+      "colourway": "dark",
+      "format": "svg",
+      "viewBox": [
+        500,
+        310
+      ]
+    },
+    "assets/logos/location/Barcelona/BATTLE-GLOBAL_Barcelona_Stacked_Light_RGB.png": {
+      "sha256": "f5a024d37838a4938a17f3c1724f9709be2497dad85a502445cabd505ba1f741",
+      "kind": "location",
+      "city": "Barcelona",
+      "layout": "stacked",
+      "colourway": "light",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/location/Barcelona/BATTLE-GLOBAL_Barcelona_Stacked_Light_RGB.svg": {
+      "sha256": "9c6e0ed35ec6e4c167fc450fb091202619ed10be1e1b4a3e19ce7611e6af06e3",
+      "kind": "location",
+      "city": "Barcelona",
+      "layout": "stacked",
+      "colourway": "light",
+      "format": "svg",
+      "viewBox": [
+        500,
+        310
+      ]
+    },
+    "assets/logos/location/Berlin/BATTLE-GLOBAL_Berlin_Linear_Dark_RGB.png": {
+      "sha256": "c2039dacde14f13248eb928444c27a7ca18ac75bb239d59d4b9f35bc2ebe0b35",
+      "kind": "location",
+      "city": "Berlin",
+      "layout": "linear",
+      "colourway": "dark",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/location/Berlin/BATTLE-GLOBAL_Berlin_Linear_Dark_RGB.svg": {
+      "sha256": "bbb5396131d57625ec1844c7cd21c62f068c3d709e1dc6a49a10b371957beac2",
+      "kind": "location",
+      "city": "Berlin",
+      "layout": "linear",
+      "colourway": "dark",
+      "format": "svg",
+      "viewBox": [
+        935.6,
+        100
+      ]
+    },
+    "assets/logos/location/Berlin/BATTLE-GLOBAL_Berlin_Linear_Light_RGB.png": {
+      "sha256": "6cd036e123b31d87791e7885e8ef05efc3f777ed07c1727cedf530781d07ed5c",
+      "kind": "location",
+      "city": "Berlin",
+      "layout": "linear",
+      "colourway": "light",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/location/Berlin/BATTLE-GLOBAL_Berlin_Linear_Light_RGB.svg": {
+      "sha256": "7cead8c28f9ef8d636633287e843092ae207627eea034d01527c420c6ceaa56f",
+      "kind": "location",
+      "city": "Berlin",
+      "layout": "linear",
+      "colourway": "light",
+      "format": "svg",
+      "viewBox": [
+        935.6,
+        100
+      ]
+    },
+    "assets/logos/location/Berlin/BATTLE-GLOBAL_Berlin_Stacked_Dark_RGB.png": {
+      "sha256": "89187e2bb1f6d4219715cc867cea2efceb627dcf916e62ff0a36d60ef815c55c",
+      "kind": "location",
+      "city": "Berlin",
+      "layout": "stacked",
+      "colourway": "dark",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/location/Berlin/BATTLE-GLOBAL_Berlin_Stacked_Dark_RGB.svg": {
+      "sha256": "afc91779eb5267d31466fb0e38343593f1273737cd25da5863faa61e24018de3",
+      "kind": "location",
+      "city": "Berlin",
+      "layout": "stacked",
+      "colourway": "dark",
+      "format": "svg",
+      "viewBox": [
+        500,
+        310
+      ]
+    },
+    "assets/logos/location/Berlin/BATTLE-GLOBAL_Berlin_Stacked_Light_RGB.png": {
+      "sha256": "496b410fbf6013e3c27f48710ff5ed7855d58e42d8bf94d43093ff25af3aa5de",
+      "kind": "location",
+      "city": "Berlin",
+      "layout": "stacked",
+      "colourway": "light",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/location/Berlin/BATTLE-GLOBAL_Berlin_Stacked_Light_RGB.svg": {
+      "sha256": "e309cca037edbf88c45bdadb85c1b0731b0d6644063ef695d771aeef67082e66",
+      "kind": "location",
+      "city": "Berlin",
+      "layout": "stacked",
+      "colourway": "light",
+      "format": "svg",
+      "viewBox": [
+        500,
+        310
+      ]
+    },
+    "assets/logos/location/Birmingham/BATTLE-GLOBAL_Birmingham_Linear_Dark_RGB.png": {
+      "sha256": "5ff5715f9f90db4f11b642e1b224eeecde8868fc3b65ec9827972e9b47ba118a",
+      "kind": "location",
+      "city": "Birmingham",
+      "layout": "linear",
+      "colourway": "dark",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/location/Birmingham/BATTLE-GLOBAL_Birmingham_Linear_Dark_RGB.svg": {
+      "sha256": "78bb28768697245e4727c72efe251c8782077fa52ec2248f22699a152615cb99",
+      "kind": "location",
+      "city": "Birmingham",
+      "layout": "linear",
+      "colourway": "dark",
+      "format": "svg",
+      "viewBox": [
+        1190.65,
+        100
+      ]
+    },
+    "assets/logos/location/Birmingham/BATTLE-GLOBAL_Birmingham_Linear_Light_RGB.png": {
+      "sha256": "87cae82800e61d1980b1668521512b36a72c01f2e1c45701169faf60ddc0a192",
+      "kind": "location",
+      "city": "Birmingham",
+      "layout": "linear",
+      "colourway": "light",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/location/Birmingham/BATTLE-GLOBAL_Birmingham_Linear_Light_RGB.svg": {
+      "sha256": "ec298dfcc17f7cd117c38d9c1c05e6774efeb9a413ace7dce1a15eab9818e980",
+      "kind": "location",
+      "city": "Birmingham",
+      "layout": "linear",
+      "colourway": "light",
+      "format": "svg",
+      "viewBox": [
+        1190.65,
+        100
+      ]
+    },
+    "assets/logos/location/Birmingham/BATTLE-GLOBAL_Birmingham_Stacked_Dark_RGB.png": {
+      "sha256": "43a9303f67ad3cc385fd02635a48d8dfddf634287caa012b12e41aec3d595212",
+      "kind": "location",
+      "city": "Birmingham",
+      "layout": "stacked",
+      "colourway": "dark",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/location/Birmingham/BATTLE-GLOBAL_Birmingham_Stacked_Dark_RGB.svg": {
+      "sha256": "7ec07e6361ae6434c77610b06dbf6f64b918d8fc30b63bc09f64f62d0d35b9d4",
+      "kind": "location",
+      "city": "Birmingham",
+      "layout": "stacked",
+      "colourway": "dark",
+      "format": "svg",
+      "viewBox": [
+        542.85,
+        310
+      ]
+    },
+    "assets/logos/location/Birmingham/BATTLE-GLOBAL_Birmingham_Stacked_Light_RGB.png": {
+      "sha256": "9da8df5e2a7e3391dece2b4d78cad9fe8a6265bbe2e8475a08169a96475b361c",
+      "kind": "location",
+      "city": "Birmingham",
+      "layout": "stacked",
+      "colourway": "light",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/location/Birmingham/BATTLE-GLOBAL_Birmingham_Stacked_Light_RGB.svg": {
+      "sha256": "cdef9b2f9103ebe6d192b248ef2d0b55e8c2bee68ccd52e19646bc7faed06ce4",
+      "kind": "location",
+      "city": "Birmingham",
+      "layout": "stacked",
+      "colourway": "light",
+      "format": "svg",
+      "viewBox": [
+        542.85,
+        310
+      ]
+    },
+    "assets/logos/location/Dubai/BATTLE-GLOBAL_Dubai_Linear_Dark_RGB.png": {
+      "sha256": "8fe95227aa27a95a80fd379f737ce948fb885545a00a2cae33ccd070342552fa",
+      "kind": "location",
+      "city": "Dubai",
+      "layout": "linear",
+      "colourway": "dark",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/location/Dubai/BATTLE-GLOBAL_Dubai_Linear_Dark_RGB.svg": {
+      "sha256": "b1d21dc6f936eb80135121caaed320d6aeaa36cf7b7709d1982ae254e1b5553f",
+      "kind": "location",
+      "city": "Dubai",
+      "layout": "linear",
+      "colourway": "dark",
+      "format": "svg",
+      "viewBox": [
+        900.6,
+        100
+      ]
+    },
+    "assets/logos/location/Dubai/BATTLE-GLOBAL_Dubai_Linear_Light_RGB.png": {
+      "sha256": "c43947aaf0711b8b5671c58aa6ef33373942313665a0accb5cd2dc798400dbca",
+      "kind": "location",
+      "city": "Dubai",
+      "layout": "linear",
+      "colourway": "light",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/location/Dubai/BATTLE-GLOBAL_Dubai_Linear_Light_RGB.svg": {
+      "sha256": "9ca88dee47207efeac8d44a91fb649f9c7da412126d2b3111fa4983d01a9e380",
+      "kind": "location",
+      "city": "Dubai",
+      "layout": "linear",
+      "colourway": "light",
+      "format": "svg",
+      "viewBox": [
+        900.6,
+        100
+      ]
+    },
+    "assets/logos/location/Dubai/BATTLE-GLOBAL_Dubai_Stacked_Dark_RGB.png": {
+      "sha256": "db54e4c3f4417e204a464ba8356bdd6a89767cc123adb8441d221e613e8d4da0",
+      "kind": "location",
+      "city": "Dubai",
+      "layout": "stacked",
+      "colourway": "dark",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/location/Dubai/BATTLE-GLOBAL_Dubai_Stacked_Dark_RGB.svg": {
+      "sha256": "51852de00280cae460dc0e76f6e412c6e29e7dab8e5a8310e0bb0df490f5a609",
+      "kind": "location",
+      "city": "Dubai",
+      "layout": "stacked",
+      "colourway": "dark",
+      "format": "svg",
+      "viewBox": [
+        500,
+        310
+      ]
+    },
+    "assets/logos/location/Dubai/BATTLE-GLOBAL_Dubai_Stacked_Light_RGB.png": {
+      "sha256": "8a39163a3ba03f0abe4f56e685f6341ace660b56c47965715f33f283657f1516",
+      "kind": "location",
+      "city": "Dubai",
+      "layout": "stacked",
+      "colourway": "light",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/location/Dubai/BATTLE-GLOBAL_Dubai_Stacked_Light_RGB.svg": {
+      "sha256": "cf9ad6e6fdfa83ea39be27794abdcba8d06dc7b3fd8b2441b876ffbab244348b",
+      "kind": "location",
+      "city": "Dubai",
+      "layout": "stacked",
+      "colourway": "light",
+      "format": "svg",
+      "viewBox": [
+        500,
+        310
+      ]
+    },
+    "assets/logos/location/Dublin/BATTLE-GLOBAL_Dublin_Linear_Dark_RGB.png": {
+      "sha256": "2be503d464014c3cbce740adc655f2c38a4d8b0299a4d767cd142887d9e7ec25",
+      "kind": "location",
+      "city": "Dublin",
+      "layout": "linear",
+      "colourway": "dark",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/location/Dublin/BATTLE-GLOBAL_Dublin_Linear_Dark_RGB.svg": {
+      "sha256": "296d6bf7d9796fcd716dc1bcc70d456a3bb082b16a89b59a0caa75f1a635ad26",
+      "kind": "location",
+      "city": "Dublin",
+      "layout": "linear",
+      "colourway": "dark",
+      "format": "svg",
+      "viewBox": [
+        950.6,
+        100
+      ]
+    },
+    "assets/logos/location/Dublin/BATTLE-GLOBAL_Dublin_Linear_Light_RGB.png": {
+      "sha256": "a408a56370f258376b2307bb1cd93e1d6a763a4e34e8805170c8051776e0ee5e",
+      "kind": "location",
+      "city": "Dublin",
+      "layout": "linear",
+      "colourway": "light",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/location/Dublin/BATTLE-GLOBAL_Dublin_Linear_Light_RGB.svg": {
+      "sha256": "6843913de0c1d4cffc92d8c4eee29143a04ed428f814af9388b02be7b41de8ef",
+      "kind": "location",
+      "city": "Dublin",
+      "layout": "linear",
+      "colourway": "light",
+      "format": "svg",
+      "viewBox": [
+        950.6,
+        100
+      ]
+    },
+    "assets/logos/location/Dublin/BATTLE-GLOBAL_Dublin_Stacked_Dark_RGB.png": {
+      "sha256": "bc70db6d630cb905b68d4453bd3606d23a414a1e9d0fd4d4c3eb452dd5a9a23b",
+      "kind": "location",
+      "city": "Dublin",
+      "layout": "stacked",
+      "colourway": "dark",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/location/Dublin/BATTLE-GLOBAL_Dublin_Stacked_Dark_RGB.svg": {
+      "sha256": "c5dd027226fb68699d87f96b68abf6d64db43e6f995bf6eccb6979f08c4fb6f3",
+      "kind": "location",
+      "city": "Dublin",
+      "layout": "stacked",
+      "colourway": "dark",
+      "format": "svg",
+      "viewBox": [
+        500,
+        310
+      ]
+    },
+    "assets/logos/location/Dublin/BATTLE-GLOBAL_Dublin_Stacked_Light_RGB.png": {
+      "sha256": "686d740043ab0c2ba6522bd64133f2de17289f5bf04a9be12e097dc1ee3089ea",
+      "kind": "location",
+      "city": "Dublin",
+      "layout": "stacked",
+      "colourway": "light",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/location/Dublin/BATTLE-GLOBAL_Dublin_Stacked_Light_RGB.svg": {
+      "sha256": "4c9a623a7152adcb955f74727507507ada1da95a71df1b46d4c3f79612bbd162",
+      "kind": "location",
+      "city": "Dublin",
+      "layout": "stacked",
+      "colourway": "light",
+      "format": "svg",
+      "viewBox": [
+        500,
+        310
+      ]
+    },
+    "assets/logos/location/London/BATTLE-GLOBAL_London_Linear_Dark_RGB.png": {
+      "sha256": "452a3d2d1562a467ffed261ff8f1eefcd6c41c6632255faf99cabd56c40f79f3",
+      "kind": "location",
+      "city": "London",
+      "layout": "linear",
+      "colourway": "dark",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/location/London/BATTLE-GLOBAL_London_Linear_Dark_RGB.svg": {
+      "sha256": "c398b5579e873d8ea01992497475c30e86d917c1cabed54458a3c27b7f09c13f",
+      "kind": "location",
+      "city": "London",
+      "layout": "linear",
+      "colourway": "dark",
+      "format": "svg",
+      "viewBox": [
+        980.6,
+        100
+      ]
+    },
+    "assets/logos/location/London/BATTLE-GLOBAL_London_Linear_Light_RGB.png": {
+      "sha256": "a2b854fb55f967e7e78e14083036cecf8ef7c657b7e12fa9053bb996a074bc13",
+      "kind": "location",
+      "city": "London",
+      "layout": "linear",
+      "colourway": "light",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/location/London/BATTLE-GLOBAL_London_Linear_Light_RGB.svg": {
+      "sha256": "d95b1c17f4969f654ada751df592c4446e4f7bcca840a911180fbdf06d5d6c94",
+      "kind": "location",
+      "city": "London",
+      "layout": "linear",
+      "colourway": "light",
+      "format": "svg",
+      "viewBox": [
+        980.6,
+        100
+      ]
+    },
+    "assets/logos/location/London/BATTLE-GLOBAL_London_Stacked_Dark_RGB.png": {
+      "sha256": "9535eeeac2171ba6c1a059a1b991136843a4c102a7c03eaacc3cc6d5ad6d1411",
+      "kind": "location",
+      "city": "London",
+      "layout": "stacked",
+      "colourway": "dark",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/location/London/BATTLE-GLOBAL_London_Stacked_Dark_RGB.svg": {
+      "sha256": "711c0deef9c059018bd8d3ec6a8335eac599a1c3e2435b2fb0a208a44e3653ad",
+      "kind": "location",
+      "city": "London",
+      "layout": "stacked",
+      "colourway": "dark",
+      "format": "svg",
+      "viewBox": [
+        500,
+        310
+      ]
+    },
+    "assets/logos/location/London/BATTLE-GLOBAL_London_Stacked_Light_RGB.png": {
+      "sha256": "63eb9652c324cc0a2fb552295686771a08d528e27bf265e6909b2a34cfd53702",
+      "kind": "location",
+      "city": "London",
+      "layout": "stacked",
+      "colourway": "light",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/location/London/BATTLE-GLOBAL_London_Stacked_Light_RGB.svg": {
+      "sha256": "738b0ea42021cfffb93cd56432082925da7640c1020a57c3a092840f6fba4ad1",
+      "kind": "location",
+      "city": "London",
+      "layout": "stacked",
+      "colourway": "light",
+      "format": "svg",
+      "viewBox": [
+        500,
+        310
+      ]
+    },
+    "assets/logos/location/New York/BATTLE-GLOBAL_New-York_Linear_Dark_RGB.png": {
+      "sha256": "a3cc8a87c9cf6424e743295da5dcc3bc2b64c60a459ec1089db921b627188da2",
+      "kind": "location",
+      "city": "New York",
+      "layout": "linear",
+      "colourway": "dark",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/location/New York/BATTLE-GLOBAL_New-York_Linear_Dark_RGB.svg": {
+      "sha256": "cc307beb88bee06cced3957bc642dd1dd137a0e12a4f18a4e9fb3018545dc11f",
+      "kind": "location",
+      "city": "New York",
+      "layout": "linear",
+      "colourway": "dark",
+      "format": "svg",
+      "viewBox": [
+        1070.6,
+        100
+      ]
+    },
+    "assets/logos/location/New York/BATTLE-GLOBAL_New-York_Linear_Light_RGB.png": {
+      "sha256": "609942a7d272d6e24b64184a8758b059875b5835a52ea7e8c0a3813b18e5ba96",
+      "kind": "location",
+      "city": "New York",
+      "layout": "linear",
+      "colourway": "light",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/location/New York/BATTLE-GLOBAL_New-York_Linear_Light_RGB.svg": {
+      "sha256": "985f232cb2e98c6be029202a7555ed06da5825d8b7fed13d15bcb1a3995b3a17",
+      "kind": "location",
+      "city": "New York",
+      "layout": "linear",
+      "colourway": "light",
+      "format": "svg",
+      "viewBox": [
+        1070.6,
+        100
+      ]
+    },
+    "assets/logos/location/New York/BATTLE-GLOBAL_New-York_Stacked_Dark_RGB.png": {
+      "sha256": "63b458ca225c43f99983a2a58c979284212ed78a99ed87eb68b855932e12faa3",
+      "kind": "location",
+      "city": "New York",
+      "layout": "stacked",
+      "colourway": "dark",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/location/New York/BATTLE-GLOBAL_New-York_Stacked_Dark_RGB.svg": {
+      "sha256": "e26f75078aef0550df368707721e2a973faf2a6c2ee82b492b6d73d0ce403bcb",
+      "kind": "location",
+      "city": "New York",
+      "layout": "stacked",
+      "colourway": "dark",
+      "format": "svg",
+      "viewBox": [
+        500,
+        310
+      ]
+    },
+    "assets/logos/location/New York/BATTLE-GLOBAL_New-York_Stacked_Light_RGB.png": {
+      "sha256": "83668a302c5710d79184c430c3bca72630fff5bf6df0a86b4fd43f13271b8e89",
+      "kind": "location",
+      "city": "New York",
+      "layout": "stacked",
+      "colourway": "light",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/location/New York/BATTLE-GLOBAL_New-York_Stacked_Light_RGB.svg": {
+      "sha256": "13579372a053c4a3ca0996d226130516df52792edb47d3d08011cfa62e7022d9",
+      "kind": "location",
+      "city": "New York",
+      "layout": "stacked",
+      "colourway": "light",
+      "format": "svg",
+      "viewBox": [
+        500,
+        310
+      ]
+    },
+    "assets/logos/location/Paris/BATTLE-GLOBAL_Paris_Linear_Dark_RGB.png": {
+      "sha256": "a4bc61dd5995dc41be096c882fc06251900928b90518e129acd61dd6ab5fd2b5",
+      "kind": "location",
+      "city": "Paris",
+      "layout": "linear",
+      "colourway": "dark",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/location/Paris/BATTLE-GLOBAL_Paris_Linear_Dark_RGB.svg": {
+      "sha256": "0bbc85fcff1511d901d5d07161044a51caa68423c603be832c03ccfd19f2c2cf",
+      "kind": "location",
+      "city": "Paris",
+      "layout": "linear",
+      "colourway": "dark",
+      "format": "svg",
+      "viewBox": [
+        900.6,
+        100
+      ]
+    },
+    "assets/logos/location/Paris/BATTLE-GLOBAL_Paris_Linear_Light_RGB.png": {
+      "sha256": "be9cd3e7c20c50f0fdc8918508aa099d0ccad4d3335598548c5c22bf719d65c3",
+      "kind": "location",
+      "city": "Paris",
+      "layout": "linear",
+      "colourway": "light",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/location/Paris/BATTLE-GLOBAL_Paris_Linear_Light_RGB.svg": {
+      "sha256": "e192d9f2392a3d9c0a418fdeceb32713435e616676066f8a8884e2ae191c06a1",
+      "kind": "location",
+      "city": "Paris",
+      "layout": "linear",
+      "colourway": "light",
+      "format": "svg",
+      "viewBox": [
+        900.6,
+        100
+      ]
+    },
+    "assets/logos/location/Paris/BATTLE-GLOBAL_Paris_Stacked_Dark_RGB.png": {
+      "sha256": "4d6a9c9fee8108228e7f6d4bc6e9fa34ef8443d2de591c4cc2ff99422ef67de6",
+      "kind": "location",
+      "city": "Paris",
+      "layout": "stacked",
+      "colourway": "dark",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/location/Paris/BATTLE-GLOBAL_Paris_Stacked_Dark_RGB.svg": {
+      "sha256": "73fcef5fd53deec961693e33753f312876fb44d01a6d51a5fcb7d664ea47f38a",
+      "kind": "location",
+      "city": "Paris",
+      "layout": "stacked",
+      "colourway": "dark",
+      "format": "svg",
+      "viewBox": [
+        500,
+        310
+      ]
+    },
+    "assets/logos/location/Paris/BATTLE-GLOBAL_Paris_Stacked_Light_RGB.png": {
+      "sha256": "7d1c081ec3cbbd693c57a70bc96b60073279d8e5b37bcb2bad2786f40790a407",
+      "kind": "location",
+      "city": "Paris",
+      "layout": "stacked",
+      "colourway": "light",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/location/Paris/BATTLE-GLOBAL_Paris_Stacked_Light_RGB.svg": {
+      "sha256": "43f6d1fbd354625b255f76b9a65285ee373ec49bffc773c8ce9be50709e34bd6",
+      "kind": "location",
+      "city": "Paris",
+      "layout": "stacked",
+      "colourway": "light",
+      "format": "svg",
+      "viewBox": [
+        500,
+        310
+      ]
+    },
+    "assets/logos/location/Stockholm/BATTLE-GLOBAL_Stockholm_Linear_Dark_RGB.png": {
+      "sha256": "ca082d110903acdb7dfd4e1f0687a5816f28bbed3aba30b0eb9317fbcfc8a45d",
+      "kind": "location",
+      "city": "Stockholm",
+      "layout": "linear",
+      "colourway": "dark",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/location/Stockholm/BATTLE-GLOBAL_Stockholm_Linear_Dark_RGB.svg": {
+      "sha256": "98607484b43f7e35d6bc5b50ff92eafca0252f5d43b83701466d07502e3b19b3",
+      "kind": "location",
+      "city": "Stockholm",
+      "layout": "linear",
+      "colourway": "dark",
+      "format": "svg",
+      "viewBox": [
+        1150.65,
+        100
+      ]
+    },
+    "assets/logos/location/Stockholm/BATTLE-GLOBAL_Stockholm_Linear_Light_RGB.png": {
+      "sha256": "58a5a426b41698f293eaefd3ac126b222655bd8ecadaca4dbbab9abe5306138e",
+      "kind": "location",
+      "city": "Stockholm",
+      "layout": "linear",
+      "colourway": "light",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/location/Stockholm/BATTLE-GLOBAL_Stockholm_Linear_Light_RGB.svg": {
+      "sha256": "daef3bac3e7062b25543c07b42100fbe4ac2a127788373d61cf6128905280acc",
+      "kind": "location",
+      "city": "Stockholm",
+      "layout": "linear",
+      "colourway": "light",
+      "format": "svg",
+      "viewBox": [
+        1150.65,
+        100
+      ]
+    },
+    "assets/logos/location/Stockholm/BATTLE-GLOBAL_Stockholm_Stacked_Dark_RGB.png": {
+      "sha256": "9edc937b63fac9d12cd1b36476826d0ea1b89565b4269101eb7f3eab65a3e456",
+      "kind": "location",
+      "city": "Stockholm",
+      "layout": "stacked",
+      "colourway": "dark",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/location/Stockholm/BATTLE-GLOBAL_Stockholm_Stacked_Dark_RGB.svg": {
+      "sha256": "7844d787aafc1fac94dab943dc4493fda2df2f351e4a22a80b479f34344043ac",
+      "kind": "location",
+      "city": "Stockholm",
+      "layout": "stacked",
+      "colourway": "dark",
+      "format": "svg",
+      "viewBox": [
+        502.85,
+        310
+      ]
+    },
+    "assets/logos/location/Stockholm/BATTLE-GLOBAL_Stockholm_Stacked_Light_RGB.png": {
+      "sha256": "fef3e070aacef4ba456ca513032e58e56582bfc4574d58079fcdd9399992bbfc",
+      "kind": "location",
+      "city": "Stockholm",
+      "layout": "stacked",
+      "colourway": "light",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/location/Stockholm/BATTLE-GLOBAL_Stockholm_Stacked_Light_RGB.svg": {
+      "sha256": "cb82a3a42a25b5e81836f6eddb012255f8e8bd400760b18f2655e60f5c3950ea",
+      "kind": "location",
+      "city": "Stockholm",
+      "layout": "stacked",
+      "colourway": "light",
+      "format": "svg",
+      "viewBox": [
+        502.85,
+        310
+      ]
+    },
+    "assets/logos/master/BATTLE-GLOBAL_Linear_Dark_RGB.png": {
+      "sha256": "f7c7341da818374e1c21b62f973174a3002be3710a8b974037ae5269e603d453",
+      "kind": "master",
+      "city": null,
+      "layout": "linear",
+      "colourway": "dark",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/master/BATTLE-GLOBAL_Linear_Dark_RGB.svg": {
+      "sha256": "eb1b7aaa610d6d2f99c96da68ad70d032ed968cf9637ee1df444e4478160beae",
+      "kind": "master",
+      "city": null,
+      "layout": "linear",
+      "colourway": "dark",
+      "format": "svg",
+      "viewBox": [
+        655.24,
+        100
+      ]
+    },
+    "assets/logos/master/BATTLE-GLOBAL_Linear_Light_RGB.png": {
+      "sha256": "a76c466c538f567952b9d14a6814ed85720cc7beb324f4b366a97a2016b8fe75",
+      "kind": "master",
+      "city": null,
+      "layout": "linear",
+      "colourway": "light",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/master/BATTLE-GLOBAL_Linear_Light_RGB.svg": {
+      "sha256": "7d433d59833f492fe0a74aa323f86bb196e293db6452239b9edf95956947c995",
+      "kind": "master",
+      "city": null,
+      "layout": "linear",
+      "colourway": "light",
+      "format": "svg",
+      "viewBox": [
+        655.24,
+        100
+      ]
+    },
+    "assets/logos/master/BATTLE-GLOBAL_Stacked_Dark_RGB.png": {
+      "sha256": "b6cd9ad95d13af7813d03c6a5b2e4a917ea8dda855dde0c643a32baddd2d6da4",
+      "kind": "master",
+      "city": null,
+      "layout": "stacked",
+      "colourway": "dark",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/master/BATTLE-GLOBAL_Stacked_Dark_RGB.svg": {
+      "sha256": "026f77cfac69d27545012f68cc84265cbd70786d2b155a649303e9e912fc3f65",
+      "kind": "master",
+      "city": null,
+      "layout": "stacked",
+      "colourway": "dark",
+      "format": "svg",
+      "viewBox": [
+        514.85,
+        200
+      ]
+    },
+    "assets/logos/master/BATTLE-GLOBAL_Stacked_Light_RGB.png": {
+      "sha256": "d8918494131b481da92a76fedb4611050cfe9363191f2fcb6a7a67005c196606",
+      "kind": "master",
+      "city": null,
+      "layout": "stacked",
+      "colourway": "light",
+      "format": "png",
+      "viewBox": null
+    },
+    "assets/logos/master/BATTLE-GLOBAL_Stacked_Light_RGB.svg": {
+      "sha256": "ae228563dc997903ffc37eccc7ea870cf9fdd0a65d890e06054ef0f629cf08dd",
+      "kind": "master",
+      "city": null,
+      "layout": "stacked",
+      "colourway": "light",
+      "format": "svg",
+      "viewBox": [
+        514.85,
+        200
+      ]
+    }
+  }
+}

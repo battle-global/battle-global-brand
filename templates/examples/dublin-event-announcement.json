@@ -1,0 +1,15 @@
+{
+  "template": "event-announcement",
+  "sizes": [
+    "grid",
+    "story"
+  ],
+  "city": "Dublin",
+  "dateLines": [
+    "SAT",
+    "20TH",
+    "MAR",
+    "2027"
+  ],
+  "url": "battlewithus.com"
+}

@@ -1,0 +1,19 @@
+/* BATTLE GLOBAL colour tokens. The only colours allowed. Source of truth: BRAND-RULES.md, section 3.
+   Use the variables; never type another hex value. */
+:root {
+  /* brand colours */
+  --bg-orange: #FF4400;
+  --bg-pink: #FCACC7;
+  /* everyday colours */
+  --bg-off-black: #191919;
+  --bg-white: #FFFFFF;
+  /* tints: backgrounds and detail only */
+  --bg-charcoal: #2B2B2B;
+  --bg-grey: #E2E2E2;
+}
+
+/* Fields and the text colour each one allows (BRAND-RULES C3). */
+.field-pink      { background: var(--bg-pink);      color: var(--bg-off-black); }   /* orange only for big display type */
+.field-orange    { background: var(--bg-orange);    color: var(--bg-pink); }        /* everything on orange is pink; at most one short line of body text */
+.field-white     { background: var(--bg-white);     color: var(--bg-off-black); }
+.field-off-black { background: var(--bg-off-black); color: var(--bg-white); }       /* white or pink; orange only for small labels, counters and the swipe arrow (28 px and under) */

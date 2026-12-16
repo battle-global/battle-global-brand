@@ -1,0 +1,48 @@
+/* BATTLE GLOBAL social templates: the one stylesheet. Rules: BRAND-RULES.md. Colours: assets/colours/tokens.css.
+   Fonts are not stored here: render.mjs adds @font-face rules for the licensed files it finds on this machine,
+   and stops if any is missing. There are no fallback fonts on purpose. */
+:root {
+  --orange: #FF4400; --pink: #FCACC7; --off-black: #191919; --white: #FFFFFF; --charcoal: #2B2B2B; --grey: #E2E2E2;
+  --m: 72px;                    /* one outer margin on posts */
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: transparent; }
+.canvas { position: relative; overflow: hidden; -webkit-font-smoothing: antialiased; text-rendering: geometricPrecision; color: var(--ink); }
+.grid { width: 1080px; height: 1350px; }
+.story { width: 1080px; height: 1920px; --m: 72px; }
+.landscape { width: 1920px; height: 1080px; --m: 96px; }
+
+/* Fields and the colours allowed on them (BRAND-RULES C3) */
+.f-pink      { background: var(--pink);      --ink: var(--off-black); --accent: var(--off-black); --rule: var(--off-black); }
+.f-orange    { background: var(--orange);    --ink: var(--pink);      --accent: var(--pink);      --rule: var(--pink); }
+.f-off-black { background: var(--off-black); --ink: var(--white);     --accent: var(--orange);    --rule: var(--white); }
+.f-white     { background: var(--white);     --ink: var(--off-black); --accent: var(--off-black); --rule: var(--off-black); }
+.f-photo     { background: var(--charcoal);  --ink: var(--white);     --accent: var(--white);     --rule: var(--white); }
+
+/* Type (BRAND-RULES T2 to T5) */
+.h60 { font-family: 'BG Midnight 60'; font-weight: 900; text-transform: uppercase; letter-spacing: -0.01em; line-height: .82; }
+.h12 { font-family: 'BG Midnight 12'; font-weight: 900; text-transform: uppercase; letter-spacing: -0.01em; line-height: .82; }
+.label { font-family: 'BG Violet'; font-weight: 400; text-transform: uppercase; letter-spacing: .3em; font-size: 20px; line-height: 1.2; }
+.body { font-family: 'BG Commons'; font-weight: 400; font-size: 34px; line-height: 1.4; }
+.body strong { font-weight: 600; }
+.body p + p { margin-top: 20px; }
+.serif { font-family: 'BG Serif'; font-weight: 400; letter-spacing: -0.02em; line-height: 1.1; }
+
+/* Placement helpers */
+.abs { position: absolute; }
+.cx { left: 0; right: 0; text-align: center; }
+.lockup { display: block; height: auto; }          /* the agency file, placed: never styled */
+
+/* Photos: always full colour, exactly as shot (BRAND-RULES P1). No filter, no tint, no duotone, no black and white,
+   no blend mode. The only addition is an optional 5% grain (grey noise, no colour change), as on the website. */
+.photo { position: absolute; inset: 0; overflow: hidden; }
+.photo img { width: 100%; height: 100%; object-fit: cover; }
+.photo .grain { position: absolute; inset: 0; width: 100%; height: 100%; opacity: .05; }
+.slot { position: absolute; inset: 0; background: var(--charcoal); }
+.slot.tag-top .slot-tag { top: 9%; bottom: auto; }
+.slot .slot-tag { position: absolute; left: 8%; right: 8%; bottom: 7%; text-align: center; color: var(--grey);
+  font-family: 'BG Violet'; text-transform: uppercase; letter-spacing: .2em; font-size: 20px; line-height: 1.7; }
+
+/* Carousel foot: counter left, small swipe arrow right. The arrow is only on carousel slides (grid posts), never on the last (BRAND-RULES F5). */
+.foot { position: absolute; left: var(--m); right: var(--m); bottom: var(--m); display: flex; justify-content: space-between; align-items: center; color: var(--accent); }
+.arrow { display: block; width: 46px; height: 18px; }

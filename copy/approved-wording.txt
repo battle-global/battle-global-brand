@@ -1,0 +1,7 @@
+# Sentences the brand owner has approved for use, word for word.
+#
+# A sentence about money, prices, codes, charity, fundraising, tax, rules, scoring, timings, what an entry includes,
+# or who the event suits needs the brand owner's approval. Approved sentences are listed here, one per line,
+# exactly as approved. The brand check accepts them word for word; any change makes a new sentence.
+#
+# Only the brand owner adds lines to this file. Assistants and other contributors never do.

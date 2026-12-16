@@ -1,0 +1,22 @@
+name: brand check
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      # Poppler draws PDF pages and reads their fonts and words, for the document checks.
+      - run: sudo apt-get update && sudo apt-get install -y poppler-utils
+      - run: npm run check:assets
+      # The licensed fonts are not in this repository, so the tests that render with them are skipped here.
+      # Render the templates locally (npm run render:examples) before merging a template change.
+      - run: npm test
